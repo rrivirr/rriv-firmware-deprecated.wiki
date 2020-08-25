@@ -2,6 +2,8 @@
 
 Number of Systems: 6
 
+Hardware setup: WaterBear Shield, Nucleo dev board, and Atlas EC board sandwich
+
 Date Delivered: May 2020
 
 Sensor setup on firmware when delivered: 
